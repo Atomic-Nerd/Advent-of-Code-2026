@@ -167,12 +167,15 @@ for row in range(yDimension):
             threeY = row
         elif val==2026:
             goalX = col
-            goalY = col
+            goalY = row
+
+print (f"Original Points: 1: ({oneX},{oneY}), 2: ({twoX},{twoY}), 3: ({threeX},{threeY})")
+print (f"Goal Point: ({goalX},{goalY})\n")
 
 original = [
-    (oneX,oneY),
-    (twoX,twoY),
-    (threeX,threeY)
+    (oneX, oneY),
+    (twoX, twoY),
+    (threeX, threeY)
 ]
 
 transformed = [
@@ -180,5 +183,6 @@ transformed = [
     newTwo,
     newThree
 ]
+D = (goalX, goalY)
 
-print(transform_point((original), transformed, (goalX,goalY)))
+print (transform_point(original, transformed, D))
